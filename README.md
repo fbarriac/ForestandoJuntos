@@ -1,3 +1,65 @@
+# 🌱 Forestando Juntos
+
+**Tecnología, participación ciudadana y compromiso ambiental.**
+
+Forestando Juntos es una iniciativa que busca promover la reforestación y la participación ambiental en Panamá mediante una plataforma digital que permite documentar las siembras de árboles.
+
+El proyecto aprovecha la tecnología para facilitar el registro de las actividades de siembra y contribuir a la organización de información útil para el seguimiento de las iniciativas ambientales.
+
+## 🎯 Objetivo del proyecto
+
+Promover la participación de personas, comunidades e instituciones en actividades de reforestación, facilitando el registro y la visualización de las siembras mediante herramientas digitales accesibles.
+
+## 🌐 Acceso a la plataforma
+
+**Sitio web:** https://forestandojuntos.org
+
+La plataforma permite registrar información sobre árboles sembrados, incluyendo su ubicación, especie y fotografía.
+
+También contempla la visualización geográfica de los registros y estadísticas administrativas organizadas por provincia y tipo de árbol.
+
+## 📖 Manual del Sembrador
+
+Forestando Juntos cuenta con un manual de usuario que explica paso a paso cómo registrar árboles sembrados mediante la plataforma digital.
+
+El manual está diseñado para facilitar el uso del sistema, incluso a personas sin conocimientos técnicos.
+
+Incluye orientaciones sobre:
+
+- Registro de árboles y datos del sembrador.
+- Geolocalización de las siembras.
+- Incorporación de fotografías.
+- Uso del PIN de custodia.
+- Consulta de registros y certificados digitales.
+
+**📗 [Consultar el Manual del Sembrador](https://forestandojuntos.org/#manual)**
+
+El manual está disponible en el sitio web y cuenta con una opción de descarga en PDF.
+
+## 🚀 Estado del proyecto
+
+**Forestando Juntos se encuentra en fase de pruebas y mejoras.**
+
+Se han realizado registros de prueba para evaluar el funcionamiento del sistema y detectar oportunidades de mejora antes de su difusión general.
+
+Algunas funciones continúan sujetas a verificación.
+
+## 🤝 Colabora con Forestando Juntos
+
+Este repositorio reúne documentación para que otras personas puedan conocer el proyecto, participar en pruebas y proponer mejoras.
+
+No es necesario tener conocimientos de programación para contribuir.
+
+Puedes consultar:
+
+- [Guía para contribuir](CONTRIBUTING.md)
+- [Primera propuesta de colaboración](PRIMER_ISSUE.md)
+
+Las propuestas recibidas serán evaluadas antes de decidir su implementación en la plataforma.
+
+---
+
+
 # Taller colaborativo: mejora Forestando Juntos
 
 Una experiencia abierta para probar el registro de árboles, detectar dificultades y preparar una propuesta que ayude a mejorar Forestando Juntos, su interacción con las personas y las estadísticas de las siembras registradas.
@@ -6,7 +68,7 @@ Una experiencia abierta para probar el registro de árboles, detectar dificultad
 
 - **Sitio:** [forestandojuntos.org](https://forestandojuntos.org/).
 - **Repositorio:** [fbarriac/ForestandoJuntos](https://github.com/fbarriac/ForestandoJuntos). Un repositorio es el espacio de GitHub que reúne los archivos y el historial de un proyecto.
-- **Duración:** [PENDIENTE: duración acordada del taller].
+- **Duración:** Flexible, según la disponibilidad de los participantes y el alcance de las pruebas.
 
 > Primera versión de la guía. La secuencia de actividades y el formato de entrega que siguen son una propuesta de organización del taller. La descripción del funcionamiento se apoya en la información del administrador, las capturas compartidas y el manual del sembrador; no constituye una prueba independiente del sitio.
 
@@ -25,7 +87,7 @@ El sitio está en periodo de pruebas, antes de su difusión general. Según el a
 - El panel administrativo muestra el total de árboles registrados y los conteos por provincia y tipo de árbol. Su acceso está reservado al administrador.
 - Se probaron registros ficticios con varias personas. Se detectaron fallos intermitentes al guardar, que el administrador informa como corregidos. Las pruebas continúan.
 
-Las capturas muestran campos para ubicación, especie, fecha, provincia, entorno, referencia del lugar, datos del sembrador, fotografía y un PIN de cuatro dígitos. El manual explica el registro, pero omite el paso del PIN y presenta un orden diferente al del formulario capturado.
+Las capturas muestran campos para ubicación, especie, fecha, provincia, entorno, referencia del lugar, datos del sembrador, fotografía y un PIN de cuatro dígitos. El Manual del Sembrador incluye instrucciones sobre el PIN de custodia de cuatro dígitos. Se recomienda contrastar periódicamente las instrucciones con el formulario actual de la plataforma para mantener la documentación actualizada.
 
 **Pendiente de verificar:** guardar y sincronizar sin internet, comprobante por WhatsApp, aprobación administrativa antes de la publicación, seguimiento mediante PIN y descarga del certificado. Son funciones descritas en el manual o anunciadas en las capturas; no se han aportado pruebas de su funcionamiento durante la preparación de esta guía.
 
@@ -79,7 +141,7 @@ Delimita un cambio que pueda entenderse y evaluarse por separado. Estas son **su
 
 | Enfoque | Ejemplo de propuesta |
 | --- | --- |
-| Instrucciones | Añadir al manual una explicación del PIN. |
+| Instrucciones | Mejorar la claridad de las instrucciones del PIN de custodia mediante ejemplos prácticos para los usuarios. |
 | Interacción | Mejorar el mensaje que aparece cuando un registro no se guarda. |
 | Estadísticas | Filtrar los conteos por fecha de siembra y provincia. |
 | Calidad de los datos | Proponer cómo distinguir registros de prueba de siembras reales en los conteos. |
@@ -114,16 +176,16 @@ README.md y CONTRIBUTING.md son los documentos de esta primera versión, propues
 | Guía del taller | Este README.md. |
 | Guía para colaborar | [CONTRIBUTING.md](CONTRIBUTING.md). |
 | Sitio para las pruebas | [forestandojuntos.org](https://forestandojuntos.org/). |
-| Manual del sembrador | Menú «Guía / Manual» del sitio. [PENDIENTE: ruta o enlace directo al manual dentro del repositorio]. |
+| Manual del sembrador | [Consultar manual en línea](https://forestandojuntos.org/#manual). |
 | Primer issue propuesto | El borrador PRIMER_ISSUE.md de este paquete está listo para copiar como título y descripción de una tarea; todavía no está publicado. |
 
 ## Dificultades y pendientes
 
 - Repetir y documentar las pruebas de guardado después de las correcciones reportadas.
-- Contrastar el manual con la interfaz actual y añadir el paso del PIN.
+- Verificar periódicamente que las instrucciones del manual coincidan con las funciones actuales de la plataforma, especialmente el registro de árboles y el PIN de custodia.
 - Verificar las funciones anunciadas que siguen sin pruebas documentadas.
 - Confirmar que se pueden recibir issues y que los participantes tienen acceso.
-- Completar la duración y la ubicación del manual en el repositorio.
+- Definir una duración orientativa para el taller», si todavía no la has establecido.
 - Eliminar los registros ficticios utilizados antes de interpretar los conteos como siembras reales.
 
 ## Cómo participar
